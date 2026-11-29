@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:44:31Z",
+  "generated_at": "2026-11-29T10:49:31Z",
   "failures": [
     {
       "bank": "ICICI Bank",
@@ -25,20 +25,14 @@
       "bank": "IndusInd Bank",
       "attempted_sources": [
         {
-          "raw": null,
-          "content_type": "text/html",
-          "status": 200,
-          "final_url": "https://www.indusind.bank.in/in/en/personal/rates.html",
           "url": "https://www.indusind.bank.in/in/en/personal/rates.html",
           "type": "html",
-          "format": "HTML",
-          "table_count": 29,
-          "error": "time data '30 Oct 2026' does not match format '%d %B %Y'"
+          "error": "HTTP 301 (https://www.indusind.bank.in/in/en/500.html) content-type=text/html"
         }
       ],
-      "failure_stage": "retail_section_detection",
+      "failure_stage": "source_fetch",
       "reason": "all official sources failed",
-      "last_http_status": 200,
+      "last_http_status": null,
       "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
     },
     {
@@ -133,6 +127,20 @@
           "url": "https://punjabandsindbank.co.in/content/interest-rates",
           "type": "html",
           "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ],
+      "failure_stage": "source_fetch",
+      "reason": "all official sources failed",
+      "last_http_status": null,
+      "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
+    },
+    {
+      "bank": "AU Small Finance Bank",
+      "attempted_sources": [
+        {
+          "url": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
+          "type": "html",
+          "error": "The read operation timed out"
         }
       ],
       "failure_stage": "source_fetch",

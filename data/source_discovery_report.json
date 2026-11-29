@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:44:31Z",
+  "generated_at": "2026-11-29T10:49:31Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -141,14 +141,14 @@
           "url": "https://www.indusind.bank.in/in/en/personal/rates.html",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://www.indusind.bank.in/in/en/personal/rates.html",
-          "content_type": "text/html",
-          "effective_date": "2026-06-15",
-          "contains_explicit_rate_table": true,
-          "automation_accessible": true,
+          "github_actions_status": 301,
+          "final_url": null,
+          "content_type": null,
+          "effective_date": null,
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
           "usable": false,
-          "reason": "time data '30 Oct 2026' does not match format '%d %B %Y'"
+          "reason": "HTTP 301 (https://www.indusind.bank.in/in/en/500.html) content-type=text/html"
         }
       ],
       "selected_source": null,
@@ -480,18 +480,18 @@
           "url": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
-          "content_type": "text/html",
+          "github_actions_status": null,
+          "final_url": null,
+          "content_type": null,
           "effective_date": null,
-          "contains_explicit_rate_table": true,
-          "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
+          "usable": false,
+          "reason": "The read operation timed out"
         }
       ],
-      "selected_source": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "Equitas Small Finance Bank",

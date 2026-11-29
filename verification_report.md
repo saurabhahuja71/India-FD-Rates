@@ -1,6 +1,6 @@
 # FD Verification Report
 
-Generated: `2026-11-28T10:45:38Z`
+Generated: `2026-11-29T10:50:38Z`
 
 ## Ranking policy
 
@@ -44,7 +44,6 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 | Canara Bank | 6.6% | 6.75% | 2 | 4 | adapter/source-column correction |
 | Punjab National Bank | 6.6% | 6.8% | 4 | 2 | adapter/source-column correction |
 | Utkarsh Small Finance Bank | 8.0% | 8.1% | — | 2 | adapter/source-column correction |
-| AU Small Finance Bank | 7.5% | 7.4% | 2 | 5 | adapter/source-column correction |
 | Jana Small Finance Bank | 8.55% | 8.0% | 1 | 3 | adapter/source-column correction |
 | Federal Bank | 6.95% | 6.9% | 5 | 5 | adapter/source-column correction |
 | Union Bank of India | 6.55% | 6.8% | 4 | 3 | adapter/source-column correction |
@@ -71,4 +70,3 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 - **Utkarsh Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `666 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.10%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.50%**; source: https://www.utkarsh.bank.in/personal/digital-products/digital-fixed-deposit
 - **Jana Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `3 Years (1095 Days)`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.00%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.30%**; source: https://www.janabank.com/interest-rates/
 - **Shivalik Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `23 months 1 day to 27 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.00%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.25%**; source: https://shivalik.bank.in/interest-rate
-- **AU Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `30 Months 1 Day to 36 Months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.40%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.90%**; source: https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates

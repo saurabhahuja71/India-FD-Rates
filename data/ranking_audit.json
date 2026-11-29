@@ -2,7 +2,7 @@
   {
     "category": "private_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-11-28T10:45:38Z",
+    "generated_at": "2026-11-29T10:50:38Z",
     "banks": [
       {
         "rank": 1,
@@ -68,7 +68,7 @@
   {
     "category": "public_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-11-28T10:45:38Z",
+    "generated_at": "2026-11-29T10:50:38Z",
     "banks": [
       {
         "rank": 1,
@@ -143,7 +143,7 @@
   {
     "category": "small_finance",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-11-28T10:45:38Z",
+    "generated_at": "2026-11-29T10:50:38Z",
     "banks": [
       {
         "rank": 1,
@@ -172,18 +172,15 @@
         "rate": 8.0,
         "status": "LIVE_VERIFIED",
         "source": "https://shivalik.bank.in/interest-rate"
-      },
-      {
-        "rank": 5,
-        "bank": "AU Small Finance Bank",
-        "rate": 7.4,
-        "status": "LIVE_VERIFIED",
-        "source": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates"
       }
     ],
     "excluded": [
       {
         "bank": "Equitas Small Finance Bank",
+        "reason": "FAILED_SOURCE_PARSING"
+      },
+      {
+        "bank": "AU Small Finance Bank",
         "reason": "FAILED_SOURCE_PARSING"
       },
       {
