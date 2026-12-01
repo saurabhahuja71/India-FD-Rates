@@ -2,7 +2,7 @@
   {
     "category": "private_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-11-30T12:04:50Z",
+    "generated_at": "2026-12-01T19:45:37Z",
     "banks": [
       {
         "rank": 1,
@@ -68,7 +68,7 @@
   {
     "category": "public_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-11-30T12:04:50Z",
+    "generated_at": "2026-12-01T19:45:37Z",
     "banks": [
       {
         "rank": 1,
@@ -79,34 +79,27 @@
       },
       {
         "rank": 2,
-        "bank": "Punjab National Bank",
-        "rate": 6.8,
-        "status": "LIVE_VERIFIED",
-        "source": "https://www.pnbindia.in/interest-rates-deposit.html"
-      },
-      {
-        "rank": 3,
         "bank": "Union Bank of India",
         "rate": 6.8,
         "status": "LIVE_VERIFIED",
         "source": "https://www.unionbankofindia.bank.in/en/details/rate-of-interest"
       },
       {
-        "rank": 4,
+        "rank": 3,
         "bank": "Canara Bank",
         "rate": 6.75,
         "status": "LIVE_VERIFIED",
         "source": "https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a."
       },
       {
-        "rank": 5,
+        "rank": 4,
         "bank": "Indian Overseas Bank",
         "rate": 6.75,
         "status": "LIVE_VERIFIED",
         "source": "https://www.iob.bank.in/en/domestic-nro-nre-retail-term-deposit-rates"
       },
       {
-        "rank": 6,
+        "rank": 5,
         "bank": "State Bank of India",
         "rate": 6.45,
         "status": "LIVE_VERIFIED",
@@ -114,6 +107,10 @@
       }
     ],
     "excluded": [
+      {
+        "bank": "Punjab National Bank",
+        "reason": "FAILED_SOURCE_PARSING"
+      },
       {
         "bank": "Indian Bank",
         "reason": "FAILED_SOURCE_PARSING"
@@ -143,28 +140,28 @@
   {
     "category": "small_finance",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-11-30T12:04:50Z",
+    "generated_at": "2026-12-01T19:45:37Z",
     "banks": [
       {
         "rank": 1,
+        "bank": "Jana Small Finance Bank",
+        "rate": 8.1,
+        "status": "LIVE_VERIFIED",
+        "source": "https://www.janabank.com/interest-rates/"
+      },
+      {
+        "rank": 2,
         "bank": "Ujjivan Small Finance Bank",
         "rate": 8.1,
         "status": "LIVE_VERIFIED",
         "source": "https://www.ujjivansfb.bank.in/interest-rates"
       },
       {
-        "rank": 2,
+        "rank": 3,
         "bank": "Utkarsh Small Finance Bank",
         "rate": 8.1,
         "status": "LIVE_VERIFIED",
         "source": "https://www.utkarsh.bank.in/personal/digital-products/digital-fixed-deposit"
-      },
-      {
-        "rank": 3,
-        "bank": "Jana Small Finance Bank",
-        "rate": 8.0,
-        "status": "LIVE_VERIFIED",
-        "source": "https://www.janabank.com/interest-rates/"
       },
       {
         "rank": 4,
