@@ -1,6 +1,6 @@
 # FD Verification Report
 
-Generated: `2026-12-03T00:53:47Z`
+Generated: `2026-12-04T03:28:42Z`
 
 ## Ranking policy
 
@@ -42,6 +42,7 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 | Bank of Baroda | 6.75% | 6.85% | 2 | 1 | adapter/source-column correction |
 | State Bank of India | 7.05% | 6.45% | — | 6 | adapter/source-column correction |
 | Canara Bank | 6.6% | 6.75% | 2 | 4 | adapter/source-column correction |
+| Punjab National Bank | 6.6% | 6.8% | 4 | 2 | adapter/source-column correction |
 | Utkarsh Small Finance Bank | 8.0% | 8.1% | — | 3 | adapter/source-column correction |
 | AU Small Finance Bank | 7.5% | 7.4% | 2 | 5 | adapter/source-column correction |
 | Jana Small Finance Bank | 8.0% | 8.1% | 3 | 1 | adapter/source-column correction |
