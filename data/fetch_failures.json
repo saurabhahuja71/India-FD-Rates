@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:01:26Z",
+  "generated_at": "2026-12-06T10:42:41Z",
   "failures": [
     {
       "bank": "ICICI Bank",
@@ -42,12 +42,12 @@
       "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
     },
     {
-      "bank": "Bank of Baroda",
+      "bank": "Punjab National Bank",
       "attempted_sources": [
         {
-          "url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores",
+          "url": "https://www.pnbindia.in/interest-rates-deposit.html",
           "type": "html",
-          "error": "<urlopen error [Errno 111] Connection refused>"
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
         }
       ],
       "failure_stage": "source_fetch",

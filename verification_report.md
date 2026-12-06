@@ -1,6 +1,6 @@
 # FD Verification Report
 
-Generated: `2026-12-05T11:02:26Z`
+Generated: `2026-12-06T10:43:44Z`
 
 ## Ranking policy
 
@@ -10,7 +10,7 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 
 | Rank | Bank | Rate | Verification |
 |---:|---|---:|---|
-| 1 | Punjab National Bank | 6.80% | LIVE_VERIFIED |
+| 1 | Bank of Baroda | 6.85% | LIVE_VERIFIED |
 | 2 | Union Bank of India | 6.80% | LIVE_VERIFIED |
 | 3 | Canara Bank | 6.75% | LIVE_VERIFIED |
 | 4 | Indian Overseas Bank | 6.75% | LIVE_VERIFIED |
@@ -40,7 +40,6 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 | Yes Bank | 7.25% | 7.0% | — | 4 | adapter/source-column correction |
 | State Bank of India | 7.05% | 6.45% | — | 5 | adapter/source-column correction |
 | Canara Bank | 6.6% | 6.75% | 2 | 3 | adapter/source-column correction |
-| Punjab National Bank | 6.6% | 6.8% | 4 | 1 | adapter/source-column correction |
 | Utkarsh Small Finance Bank | 8.0% | 8.1% | — | 3 | adapter/source-column correction |
 | AU Small Finance Bank | 7.5% | 7.4% | 2 | 5 | adapter/source-column correction |
 | Jana Small Finance Bank | 8.0% | 8.1% | 3 | 1 | adapter/source-column correction |
@@ -59,7 +58,7 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 - **Yes Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `18 months 1 day < 24 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.00%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.75%**; source: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTE74C9031F1EA4D3B98EC33112F600AC5/native/yb_interest_rates_on_savings_account_n_term_deposit_1jan2026.pdf?download=false
 - **Federal Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `18 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.90%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.50%**; source: https://www.federal.bank.in/deposit-rate
 ### public_sector
-- **Punjab National Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `680 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.80%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.30%**; source: https://www.pnbindia.in/interest-rates-deposit.html
+- **Bank of Baroda** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `bob Golden Goal deposit Scheme (555 Days)`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.85%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.35%**; source: https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores
 - **Union Bank of India** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `555 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.80%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.30%**; source: https://www.unionbankofindia.bank.in/en/details/rate-of-interest
 - **Canara Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `555 Days ##`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.75%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.25%**; source: https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.
 - **Indian Overseas Bank** — table: `Revised retail deposits below Rs. 3 Crore; callable counterpart to separately listed non-callable deposits`; tenure: `444 Days`; regular column: `Revised Rates for Deposits below Rs. 3 Crore W.E.F 10.11.2026 (in %)` = **6.75%**; senior column: `Senior Citizen additional interest: +0.50% over applicable retail rate` = **7.25%**; source: https://www.iob.bank.in/en/domestic-nro-nre-retail-term-deposit-rates
