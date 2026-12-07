@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:42:41Z",
+  "generated_at": "2026-12-07T11:55:22Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -523,7 +523,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.jana.bank.in/interest-rates/",
           "content_type": "text/html",
-          "effective_date": "2026-12-06",
+          "effective_date": "2026-12-07",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,

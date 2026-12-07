@@ -2,7 +2,7 @@
   {
     "category": "private_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-06T10:43:44Z",
+    "generated_at": "2026-12-07T11:56:28Z",
     "banks": [
       {
         "rank": 1,
@@ -68,7 +68,7 @@
   {
     "category": "public_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-06T10:43:44Z",
+    "generated_at": "2026-12-07T11:56:28Z",
     "banks": [
       {
         "rank": 1,
@@ -140,7 +140,7 @@
   {
     "category": "small_finance",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-06T10:43:44Z",
+    "generated_at": "2026-12-07T11:56:28Z",
     "banks": [
       {
         "rank": 1,
