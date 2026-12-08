@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:55:22Z",
+  "generated_at": "2026-12-08T13:33:59Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -108,31 +108,31 @@
           "url": "https://www.yes.bank.in/personal-banking/yes-individual/deposits/fixed-deposit",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://www.yes.bank.in/personal-banking/yes-individual/deposits/fixed-deposit",
-          "content_type": "text/html",
+          "github_actions_status": null,
+          "final_url": null,
+          "content_type": null,
           "effective_date": null,
-          "contains_explicit_rate_table": false,
-          "automation_accessible": true,
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
           "usable": false,
-          "reason": "no eligible retail rate rows found"
+          "reason": "The read operation timed out"
         },
         {
           "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTE74C9031F1EA4D3B98EC33112F600AC5/native/yb_interest_rates_on_savings_account_n_term_deposit_1jan2026.pdf?download=false",
           "source_type": "pdf",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTE74C9031F1EA4D3B98EC33112F600AC5/native/yb_interest_rates_on_savings_account_n_term_deposit_1jan2026.pdf?download=false",
-          "content_type": "application/pdf",
+          "github_actions_status": null,
+          "final_url": null,
+          "content_type": null,
           "effective_date": null,
           "contains_explicit_rate_table": null,
-          "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "automation_accessible": false,
+          "usable": false,
+          "reason": "The read operation timed out"
         }
       ],
-      "selected_source": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTE74C9031F1EA4D3B98EC33112F600AC5/native/yb_interest_rates_on_savings_account_n_term_deposit_1jan2026.pdf?download=false",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "IndusInd Bank",
@@ -181,18 +181,18 @@
           "url": "https://www.bandhan.bank.in/fixed-deposit",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://www.bandhan.bank.in/fixed-deposit",
-          "content_type": "text/html",
-          "effective_date": "2026-06-20",
-          "contains_explicit_rate_table": true,
-          "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "github_actions_status": null,
+          "final_url": null,
+          "content_type": null,
+          "effective_date": null,
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
+          "usable": false,
+          "reason": "The read operation timed out"
         }
       ],
-      "selected_source": "https://www.bandhan.bank.in/fixed-deposit",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "State Bank of India",
@@ -264,7 +264,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.",
           "content_type": "text/html",
-          "effective_date": "2026-11-02",
+          "effective_date": "2026-12-09",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,
@@ -523,7 +523,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.jana.bank.in/interest-rates/",
           "content_type": "text/html",
-          "effective_date": "2026-12-07",
+          "effective_date": "2026-12-08",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,
