@@ -2,38 +2,45 @@
   {
     "category": "private_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-08T13:35:13Z",
+    "generated_at": "2026-12-09T15:17:20Z",
     "banks": [
       {
         "rank": 1,
+        "bank": "Bandhan Bank",
+        "rate": 7.45,
+        "status": "LIVE_VERIFIED",
+        "source": "https://www.bandhan.bank.in/fixed-deposit"
+      },
+      {
+        "rank": 2,
         "bank": "IDFC FIRST Bank",
         "rate": 7.25,
         "status": "LIVE_VERIFIED",
         "source": "https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates"
       },
       {
-        "rank": 2,
+        "rank": 3,
         "bank": "Federal Bank",
         "rate": 7.15,
         "status": "LIVE_VERIFIED",
         "source": "https://www.federal.bank.in/deposit-rate"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "bank": "RBL Bank",
         "rate": 7.0,
         "status": "LIVE_VERIFIED",
         "source": "https://www.rbl.bank.in/interest-rates"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "bank": "HDFC Bank",
         "rate": 6.6,
         "status": "LIVE_VERIFIED",
         "source": "https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate"
       },
       {
-        "rank": 5,
+        "rank": 6,
         "bank": "Axis Bank",
         "rate": 6.5,
         "status": "LIVE_VERIFIED",
@@ -52,17 +59,13 @@
       {
         "bank": "IndusInd Bank",
         "reason": "FAILED_SOURCE_PARSING"
-      },
-      {
-        "bank": "Bandhan Bank",
-        "reason": "FAILED_SOURCE_PARSING"
       }
     ]
   },
   {
     "category": "public_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-08T13:35:13Z",
+    "generated_at": "2026-12-09T15:17:20Z",
     "banks": [
       {
         "rank": 1,
@@ -134,7 +137,7 @@
   {
     "category": "small_finance",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-08T13:35:13Z",
+    "generated_at": "2026-12-09T15:17:20Z",
     "banks": [
       {
         "rank": 1,
