@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:18:21Z",
+  "generated_at": "2026-12-11T18:32:12Z",
   "failures": [
     {
       "bank": "ICICI Bank",
@@ -58,20 +58,6 @@
       "failure_stage": "retail_section_detection",
       "reason": "all official sources failed",
       "last_http_status": 200,
-      "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
-    },
-    {
-      "bank": "Bank of Baroda",
-      "attempted_sources": [
-        {
-          "url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores",
-          "type": "html",
-          "error": "<urlopen error [Errno 111] Connection refused>"
-        }
-      ],
-      "failure_stage": "source_fetch",
-      "reason": "all official sources failed",
-      "last_http_status": null,
       "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
     },
     {
@@ -242,6 +228,20 @@
           "url": "https://unitybank.co.in/interest-rates",
           "type": "html",
           "error": "HTTP 404 (https://unitybank.co.in/interest-rates) content-type=text/plain"
+        }
+      ],
+      "failure_stage": "source_fetch",
+      "reason": "all official sources failed",
+      "last_http_status": null,
+      "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
+    },
+    {
+      "bank": "Shivalik Small Finance Bank",
+      "attempted_sources": [
+        {
+          "url": "https://shivalik.bank.in/interest-rate",
+          "type": "html",
+          "error": "<urlopen error timed out>"
         }
       ],
       "failure_stage": "source_fetch",

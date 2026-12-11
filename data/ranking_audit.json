@@ -2,21 +2,21 @@
   {
     "category": "private_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-10T17:19:38Z",
+    "generated_at": "2026-12-11T18:33:31Z",
     "banks": [
       {
         "rank": 1,
+        "bank": "IDFC FIRST Bank",
+        "rate": 7.5,
+        "status": "LIVE_VERIFIED",
+        "source": "https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates"
+      },
+      {
+        "rank": 2,
         "bank": "Bandhan Bank",
         "rate": 7.45,
         "status": "LIVE_VERIFIED",
         "source": "https://www.bandhan.bank.in/fixed-deposit"
-      },
-      {
-        "rank": 2,
-        "bank": "IDFC FIRST Bank",
-        "rate": 7.25,
-        "status": "LIVE_VERIFIED",
-        "source": "https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates"
       },
       {
         "rank": 3,
@@ -65,7 +65,7 @@
   {
     "category": "public_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-10T17:19:38Z",
+    "generated_at": "2026-12-11T18:33:31Z",
     "banks": [
       {
         "rank": 1,
@@ -83,13 +83,20 @@
       },
       {
         "rank": 3,
+        "bank": "Bank of Baroda",
+        "rate": 6.85,
+        "status": "LIVE_VERIFIED",
+        "source": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores"
+      },
+      {
+        "rank": 4,
         "bank": "Union Bank of India",
         "rate": 6.8,
         "status": "LIVE_VERIFIED",
         "source": "https://www.unionbankofindia.bank.in/en/details/rate-of-interest"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "bank": "State Bank of India",
         "rate": 6.45,
         "status": "LIVE_VERIFIED",
@@ -97,10 +104,6 @@
       }
     ],
     "excluded": [
-      {
-        "bank": "Bank of Baroda",
-        "reason": "FAILED_SOURCE_PARSING"
-      },
       {
         "bank": "Punjab National Bank",
         "reason": "FAILED_SOURCE_PARSING"
@@ -134,21 +137,21 @@
   {
     "category": "small_finance",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-10T17:19:38Z",
+    "generated_at": "2026-12-11T18:33:31Z",
     "banks": [
       {
         "rank": 1,
+        "bank": "Ujjivan Small Finance Bank",
+        "rate": 8.2,
+        "status": "LIVE_VERIFIED",
+        "source": "https://www.ujjivansfb.bank.in/interest-rates"
+      },
+      {
+        "rank": 2,
         "bank": "Jana Small Finance Bank",
         "rate": 8.1,
         "status": "LIVE_VERIFIED",
         "source": "https://www.janabank.com/interest-rates/"
-      },
-      {
-        "rank": 2,
-        "bank": "Ujjivan Small Finance Bank",
-        "rate": 8.1,
-        "status": "LIVE_VERIFIED",
-        "source": "https://www.ujjivansfb.bank.in/interest-rates"
       },
       {
         "rank": 3,
@@ -159,13 +162,6 @@
       },
       {
         "rank": 4,
-        "bank": "Shivalik Small Finance Bank",
-        "rate": 8.0,
-        "status": "LIVE_VERIFIED",
-        "source": "https://shivalik.bank.in/interest-rate"
-      },
-      {
-        "rank": 5,
         "bank": "AU Small Finance Bank",
         "rate": 7.4,
         "status": "LIVE_VERIFIED",
@@ -187,6 +183,10 @@
       },
       {
         "bank": "Unity Small Finance Bank",
+        "reason": "FAILED_SOURCE_PARSING"
+      },
+      {
+        "bank": "Shivalik Small Finance Bank",
         "reason": "FAILED_SOURCE_PARSING"
       }
     ]
