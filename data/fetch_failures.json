@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:32:12Z",
+  "generated_at": "2026-12-12T17:10:28Z",
   "failures": [
     {
       "bank": "ICICI Bank",
@@ -228,20 +228,6 @@
           "url": "https://unitybank.co.in/interest-rates",
           "type": "html",
           "error": "HTTP 404 (https://unitybank.co.in/interest-rates) content-type=text/plain"
-        }
-      ],
-      "failure_stage": "source_fetch",
-      "reason": "all official sources failed",
-      "last_http_status": null,
-      "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
-    },
-    {
-      "bank": "Shivalik Small Finance Bank",
-      "attempted_sources": [
-        {
-          "url": "https://shivalik.bank.in/interest-rate",
-          "type": "html",
-          "error": "<urlopen error timed out>"
         }
       ],
       "failure_stage": "source_fetch",

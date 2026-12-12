@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:32:12Z",
+  "generated_at": "2026-12-12T17:10:28Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -640,18 +640,18 @@
           "url": "https://shivalik.bank.in/interest-rate",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": null,
-          "final_url": null,
-          "content_type": null,
+          "github_actions_status": 200,
+          "final_url": "https://shivalik.bank.in/interest-rate",
+          "content_type": "text/html",
           "effective_date": null,
-          "contains_explicit_rate_table": null,
-          "automation_accessible": false,
-          "usable": false,
-          "reason": "<urlopen error timed out>"
+          "contains_explicit_rate_table": true,
+          "automation_accessible": true,
+          "usable": true,
+          "reason": "Official source fetched and bank-specific parser validated retail rows."
         }
       ],
-      "selected_source": null,
-      "collection_status": "FAILED"
+      "selected_source": "https://shivalik.bank.in/interest-rate",
+      "collection_status": "LIVE_VERIFIED"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # FD Verification Report
 
-Generated: `2026-12-11T18:33:31Z`
+Generated: `2026-12-12T17:11:44Z`
 
 ## Ranking policy
 
@@ -35,12 +35,13 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 | Bank | Old rate | Corrected rate | Old rank | New rank | Root cause |
 |---|---:|---:|---:|---:|---|
 | IDFC FIRST Bank | 7.25% | 7.5% | 2 | 1 | adapter/source-column correction |
-| HDFC Bank | 6.5% | 6.6% | 7 | 5 | adapter/source-column correction |
-| Axis Bank | 6.75% | 6.5% | 6 | 6 | adapter/source-column correction |
+| HDFC Bank | 6.5% | 6.6% | 7 | 6 | adapter/source-column correction |
+| Axis Bank | 6.5% | 6.75% | 6 | 5 | adapter/source-column correction |
+| Bank of Baroda | 6.75% | 6.85% | 2 | 3 | adapter/source-column correction |
 | State Bank of India | 7.05% | 6.45% | — | 5 | adapter/source-column correction |
 | Canara Bank | 6.75% | 6.95% | 3 | 1 | adapter/source-column correction |
 | Utkarsh Small Finance Bank | 8.0% | 8.1% | — | 3 | adapter/source-column correction |
-| AU Small Finance Bank | 7.5% | 7.4% | 2 | 4 | adapter/source-column correction |
+| AU Small Finance Bank | 7.5% | 7.4% | 2 | 5 | adapter/source-column correction |
 | Jana Small Finance Bank | 8.0% | 8.1% | 3 | 2 | adapter/source-column correction |
 | Federal Bank | 6.9% | 7.15% | 5 | 3 | adapter/source-column correction |
 | Union Bank of India | 6.55% | 6.8% | 4 | 4 | adapter/source-column correction |
@@ -55,7 +56,7 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 - **Bandhan Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `2 years to less than 3 years`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.45%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.95%**; source: https://www.bandhan.bank.in/fixed-deposit
 - **Federal Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `18 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.15%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.75%**; source: https://www.federal.bank.in/deposit-rate
 - **RBL Bank** — table: `Fixed Deposits – Less than INR 3 crores – Premature Withdrawal Allowed`; tenure: `18 months to less than 60 months`; regular column: `General Citizen — Interest Rates (per annum)` = **7.00%**; senior column: `Senior Citizen — Senior Citizen Interest Rates (per annum)` = **7.50%**; source: https://www.rbl.bank.in/interest-rates
-- **HDFC Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `3 Years 1 day to < 4 Years 7 Months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.60%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.20%**; source: https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate
+- **Axis Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `18 months < 2 years`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.75%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.50%**; source: https://www.axisbank.com/interest-rate-on-deposits
 ### public_sector
 - **Canara Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `555 Days ##`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.95%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.45%**; source: https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.
 - **Indian Overseas Bank** — table: `Revised retail deposits below Rs. 3 Crore; callable counterpart to separately listed non-callable deposits`; tenure: `444 Days`; regular column: `Revised Rates for Deposits below Rs. 3 Crore W.E.F 10.12.2026 (in %)` = **6.95%**; senior column: `Senior Citizen additional interest: +0.50% over applicable retail rate` = **7.45%**; source: https://www.iob.bank.in/en/domestic-nro-nre-retail-term-deposit-rates
@@ -66,4 +67,5 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 - **Ujjivan Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `3 Year 1 Day – 3 year 6 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.20%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.70%**; source: https://www.ujjivansfb.bank.in/interest-rates
 - **Jana Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `3 Years (1095 Days)`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.10%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.60%**; source: https://www.janabank.com/interest-rates/
 - **Utkarsh Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `666 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.10%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.50%**; source: https://www.utkarsh.bank.in/personal/digital-products/digital-fixed-deposit
+- **Shivalik Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `23 months 1 day to 27 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.00%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.25%**; source: https://shivalik.bank.in/interest-rate
 - **AU Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `30 Months 1 Day to 36 Months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.40%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.90%**; source: https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates
