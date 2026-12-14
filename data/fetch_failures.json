@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:27:16Z",
+  "generated_at": "2026-12-14T17:51:31Z",
   "failures": [
     {
       "bank": "ICICI Bank",
@@ -53,6 +53,26 @@
           "format": "HTML",
           "table_count": 29,
           "error": "time data '30 Oct 2026' does not match format '%d %B %Y'"
+        }
+      ],
+      "failure_stage": "retail_section_detection",
+      "reason": "all official sources failed",
+      "last_http_status": 200,
+      "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
+    },
+    {
+      "bank": "State Bank of India",
+      "attempted_sources": [
+        {
+          "raw": null,
+          "content_type": "text/html",
+          "status": 200,
+          "final_url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
+          "url": "https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
+          "type": "html",
+          "format": "HTML",
+          "table_count": 2,
+          "error": "SBI retail rate rows not found"
         }
       ],
       "failure_stage": "retail_section_detection",

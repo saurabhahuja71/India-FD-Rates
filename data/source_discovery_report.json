@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:27:16Z",
+  "generated_at": "2026-12-14T17:51:31Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -204,15 +204,15 @@
           "github_actions_status": 200,
           "final_url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
           "content_type": "text/html",
-          "effective_date": "2025-07-15",
+          "effective_date": "2026-12-15",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "usable": false,
+          "reason": "SBI retail rate rows not found"
         }
       ],
-      "selected_source": "https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "Bank of Baroda",
@@ -224,7 +224,7 @@
           "github_actions_status": 200,
           "final_url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores",
           "content_type": "text/html",
-          "effective_date": "2026-11-12",
+          "effective_date": "2026-12-14",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,
@@ -523,7 +523,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.jana.bank.in/interest-rates/",
           "content_type": "text/html",
-          "effective_date": "2026-12-12",
+          "effective_date": "2026-12-14",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,

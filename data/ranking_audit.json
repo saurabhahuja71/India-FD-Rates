@@ -2,7 +2,7 @@
   {
     "category": "private_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-13T16:28:34Z",
+    "generated_at": "2026-12-14T17:52:44Z",
     "banks": [
       {
         "rank": 1,
@@ -65,28 +65,28 @@
   {
     "category": "public_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-13T16:28:34Z",
+    "generated_at": "2026-12-14T17:52:44Z",
     "banks": [
       {
         "rank": 1,
+        "bank": "Bank of Baroda",
+        "rate": 6.95,
+        "status": "LIVE_VERIFIED",
+        "source": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores"
+      },
+      {
+        "rank": 2,
         "bank": "Canara Bank",
         "rate": 6.95,
         "status": "LIVE_VERIFIED",
         "source": "https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a."
       },
       {
-        "rank": 2,
+        "rank": 3,
         "bank": "Indian Overseas Bank",
         "rate": 6.95,
         "status": "LIVE_VERIFIED",
         "source": "https://www.iob.bank.in/en/domestic-nro-nre-retail-term-deposit-rates"
-      },
-      {
-        "rank": 3,
-        "bank": "Bank of Baroda",
-        "rate": 6.85,
-        "status": "LIVE_VERIFIED",
-        "source": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores"
       },
       {
         "rank": 4,
@@ -94,16 +94,13 @@
         "rate": 6.8,
         "status": "LIVE_VERIFIED",
         "source": "https://www.unionbankofindia.bank.in/en/details/rate-of-interest"
-      },
-      {
-        "rank": 5,
-        "bank": "State Bank of India",
-        "rate": 6.45,
-        "status": "LIVE_VERIFIED",
-        "source": "https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits"
       }
     ],
     "excluded": [
+      {
+        "bank": "State Bank of India",
+        "reason": "FAILED_SOURCE_PARSING"
+      },
       {
         "bank": "Punjab National Bank",
         "reason": "FAILED_SOURCE_PARSING"
@@ -137,7 +134,7 @@
   {
     "category": "small_finance",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-13T16:28:34Z",
+    "generated_at": "2026-12-14T17:52:44Z",
     "banks": [
       {
         "rank": 1,
