@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:51:31Z",
+  "generated_at": "2026-12-15T21:58:50Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -11,15 +11,15 @@
           "github_actions_status": 200,
           "final_url": "https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate",
           "content_type": "text/html",
-          "effective_date": "2026-11-04",
+          "effective_date": "2026-12-16",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "usable": false,
+          "reason": "max() iterable argument is empty"
         }
       ],
-      "selected_source": "https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "ICICI Bank",
@@ -241,18 +241,18 @@
           "url": "https://www.pnbindia.in/interest-rates-deposit.html",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": null,
-          "final_url": null,
-          "content_type": null,
-          "effective_date": null,
-          "contains_explicit_rate_table": null,
-          "automation_accessible": false,
-          "usable": false,
-          "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+          "github_actions_status": 200,
+          "final_url": "https://pnb.bank.in/interest-rates-deposit.html",
+          "content_type": "text/html",
+          "effective_date": "2026-03-01",
+          "contains_explicit_rate_table": true,
+          "automation_accessible": true,
+          "usable": true,
+          "reason": "Official source fetched and bank-specific parser validated retail rows."
         }
       ],
-      "selected_source": null,
-      "collection_status": "FAILED"
+      "selected_source": "https://www.pnbindia.in/interest-rates-deposit.html",
+      "collection_status": "LIVE_VERIFIED"
     },
     {
       "bank": "Canara Bank",
@@ -523,7 +523,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.jana.bank.in/interest-rates/",
           "content_type": "text/html",
-          "effective_date": "2026-12-14",
+          "effective_date": "2026-12-16",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,
