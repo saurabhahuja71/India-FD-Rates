@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "methodology": "Only VERIFIED rows participate in current rankings. Legacy values without exact extracted evidence are SAMPLE and are never presented as current rates.",
   "rows": [
     {
@@ -11,7 +11,7 @@
       "senior_rate": 7.75,
       "senior_tenure": "500 days – 2 years",
       "effective_date": "2026-12-12",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
       "source_type": "official_bank_website",
       "evidence": {
@@ -68,7 +68,7 @@
       "senior_rate": 7.5,
       "senior_tenure": "18 months < 2 years",
       "effective_date": null,
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.axisbank.com/interest-rate-on-deposits",
       "source_type": "official_bank_website",
       "evidence": {
@@ -144,25 +144,25 @@
     {
       "bank_name": "Bank of Baroda",
       "category": "public_sector",
-      "status": "FAILED",
-      "regular_rate": null,
-      "regular_tenure": null,
-      "senior_rate": null,
-      "senior_tenure": null,
-      "effective_date": null,
-      "verified_at": null,
+      "status": "VERIFIED",
+      "regular_rate": 6.95,
+      "regular_tenure": "bob Golden Goal deposit Scheme (555 Days)",
+      "senior_rate": 7.45,
+      "senior_tenure": "bob Golden Goal deposit Scheme (555 Days)",
+      "effective_date": "2026-12-14",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores",
       "source_type": "official_bank_website",
       "evidence": {
-        "matched_tenure": null,
-        "matched_regular_rate": null,
-        "matched_senior_rate": null
+        "matched_tenure": "bob Golden Goal deposit Scheme (555 Days)",
+        "matched_regular_rate": "6.95%",
+        "matched_senior_rate": "7.45%"
       },
       "notes": "Includes the bank's callable bob Golden Goal 555-day special deposit scheme; verify scheme terms before booking.",
       "deposit_category": "Domestic retail term deposit",
       "deposit_limit": "Below ₹3 crore",
       "row_count": 15,
-      "verification_status": "FAILED",
+      "verification_status": "LIVE_VERIFIED",
       "callable": true,
       "customer_type": "RESIDENT_DOMESTIC_RETAIL_INDIVIDUAL",
       "source_table": "Callable domestic resident retail FD table (adapter-selected)",
@@ -206,7 +206,7 @@
       "senior_rate": 7.45,
       "senior_tenure": "555 Days ##",
       "effective_date": "2026-12-09",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.",
       "source_type": "official_bank_website",
       "evidence": {
@@ -229,18 +229,18 @@
       "bank_name": "Punjab National Bank",
       "category": "public_sector",
       "status": "VERIFIED",
-      "regular_rate": 6.8,
+      "regular_rate": 7.0,
       "regular_tenure": "680 Days",
-      "senior_rate": 7.3,
+      "senior_rate": 7.5,
       "senior_tenure": "680 Days",
-      "effective_date": "2026-11-05",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "effective_date": "2026-12-18",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.pnbindia.in/interest-rates-deposit.html",
       "source_type": "official_bank_website",
       "evidence": {
         "matched_tenure": "680 Days",
-        "matched_regular_rate": "6.80%",
-        "matched_senior_rate": "7.30%"
+        "matched_regular_rate": "7.00%",
+        "matched_senior_rate": "7.50%"
       },
       "notes": "Retail domestic term deposit; special-tenure scheme may have an end date.",
       "deposit_category": "Domestic retail term deposit",
@@ -284,7 +284,7 @@
       "senior_rate": 8.5,
       "senior_tenure": "666 Days",
       "effective_date": "2022-04-01",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.utkarsh.bank.in/personal/digital-products/digital-fixed-deposit",
       "source_type": "official_bank_website",
       "evidence": {
@@ -335,7 +335,7 @@
       "senior_rate": 8.1,
       "senior_tenure": "24 Months 1 Day to 30 Months",
       "effective_date": null,
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
       "source_type": "official_bank_website",
       "evidence": {
@@ -383,16 +383,16 @@
       "status": "VERIFIED",
       "regular_rate": 8.1,
       "regular_tenure": "3 Years (1095 Days)",
-      "senior_rate": 8.6,
+      "senior_rate": 8.75,
       "senior_tenure": "3 Years (1095 Days)",
-      "effective_date": "2026-12-17",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "effective_date": "2026-12-18",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.janabank.com/interest-rates/",
       "source_type": "official_bank_website",
       "evidence": {
         "matched_tenure": "3 Years (1095 Days)",
         "matched_regular_rate": "8.10%",
-        "matched_senior_rate": "8.60%"
+        "matched_senior_rate": "8.75%"
       },
       "notes": "Resident retail deposit; confirm current slab and callable status.",
       "deposit_category": "Domestic retail fixed deposit",
@@ -415,7 +415,7 @@
       "senior_rate": 7.75,
       "senior_tenure": "18 months",
       "effective_date": "2022-10-21",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.federal.bank.in/deposit-rate",
       "source_type": "official_bank_website",
       "evidence": {
@@ -472,7 +472,7 @@
       "senior_rate": 7.3,
       "senior_tenure": "555 Days",
       "effective_date": "2026-11-21",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.unionbankofindia.bank.in/en/details/rate-of-interest",
       "source_type": "official_bank_website",
       "evidence": {
@@ -522,7 +522,7 @@
       "senior_rate": 8.7,
       "senior_tenure": "3 Year 1 Day – 3 year 6 months",
       "effective_date": "2026-12-11",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.ujjivansfb.bank.in/interest-rates",
       "source_type": "official_bank_website",
       "evidence": {
@@ -572,7 +572,7 @@
       "senior_rate": 7.9,
       "senior_tenure": "18 months to 36 months",
       "effective_date": "2026-12-15",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.rbl.bank.in/interest-rates",
       "source_type": "official_bank_website",
       "evidence": {
@@ -601,7 +601,7 @@
       "senior_rate": 7.95,
       "senior_tenure": "2 years to less than 3 years",
       "effective_date": "2026-06-20",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://www.bandhan.bank.in/fixed-deposit",
       "source_type": "official_bank_website",
       "evidence": {
@@ -623,23 +623,23 @@
     {
       "bank_name": "Indian Overseas Bank",
       "category": "public_sector",
-      "status": "VERIFIED",
-      "regular_rate": 6.95,
-      "regular_tenure": "444 Days",
-      "senior_rate": 7.45,
-      "senior_tenure": "444 Days",
-      "effective_date": "2026-12-10",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "status": "FAILED",
+      "regular_rate": null,
+      "regular_tenure": null,
+      "senior_rate": null,
+      "senior_tenure": null,
+      "effective_date": null,
+      "verified_at": null,
       "source_url": "https://www.iob.bank.in/en/domestic-nro-nre-retail-term-deposit-rates",
       "source_type": "official_bank_website",
       "evidence": {
-        "matched_tenure": "444 Days",
-        "matched_regular_rate": "6.95%",
-        "matched_senior_rate": "7.45%"
+        "matched_tenure": null,
+        "matched_regular_rate": null,
+        "matched_senior_rate": null
       },
       "deposit_category": "Domestic retail term deposit",
       "deposit_limit": "Below ₹3 crore",
-      "verification_status": "LIVE_VERIFIED",
+      "verification_status": "FAILED",
       "callable": true,
       "customer_type": "RESIDENT_DOMESTIC_RETAIL_INDIVIDUAL",
       "source_table": "Revised retail deposits below Rs. 3 Crore; callable counterpart to separately listed non-callable deposits",
@@ -720,7 +720,7 @@
       "senior_rate": 8.25,
       "senior_tenure": "23 months 1 day to 27 months",
       "effective_date": "2026-09-01",
-      "verified_at": "2026-12-17T08:43:37Z",
+      "verified_at": "2026-12-18T08:38:29Z",
       "source_url": "https://shivalik.bank.in/interest-rate",
       "source_type": "official_bank_website",
       "evidence": {

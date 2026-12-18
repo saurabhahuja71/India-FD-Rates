@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:43:37Z",
+  "generated_at": "2026-12-18T08:38:29Z",
   "failures": [
     {
       "bank": "HDFC Bank",
@@ -101,20 +101,6 @@
       "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
     },
     {
-      "bank": "Bank of Baroda",
-      "attempted_sources": [
-        {
-          "url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores",
-          "type": "html",
-          "error": "<urlopen error timed out>"
-        }
-      ],
-      "failure_stage": "source_fetch",
-      "reason": "all official sources failed",
-      "last_http_status": null,
-      "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
-    },
-    {
       "bank": "Indian Bank",
       "attempted_sources": [
         {
@@ -155,6 +141,26 @@
       "failure_stage": "source_fetch",
       "reason": "all official sources failed",
       "last_http_status": null,
+      "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
+    },
+    {
+      "bank": "Indian Overseas Bank",
+      "attempted_sources": [
+        {
+          "raw": null,
+          "content_type": "text/html",
+          "status": 200,
+          "final_url": "https://www.iob.bank.in/en/bulkdeposit",
+          "url": "https://www.iob.bank.in/en/domestic-nro-nre-retail-term-deposit-rates",
+          "type": "html",
+          "format": "HTML",
+          "table_count": 3,
+          "error": "IOB revised retail deposit table not found"
+        }
+      ],
+      "failure_stage": "retail_section_detection",
+      "reason": "all official sources failed",
+      "last_http_status": 200,
       "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
     },
     {
