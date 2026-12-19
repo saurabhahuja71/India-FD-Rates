@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:38:29Z",
+  "generated_at": "2026-12-19T08:20:32Z",
   "failures": [
     {
       "bank": "HDFC Bank",
@@ -84,20 +84,14 @@
       "bank": "State Bank of India",
       "attempted_sources": [
         {
-          "raw": null,
-          "content_type": "text/html",
-          "status": 200,
-          "final_url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
           "url": "https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
           "type": "html",
-          "format": "HTML",
-          "table_count": 2,
-          "error": "SBI retail rate rows not found"
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ],
-      "failure_stage": "retail_section_detection",
+      "failure_stage": "source_fetch",
       "reason": "all official sources failed",
-      "last_http_status": 200,
+      "last_http_status": null,
       "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
     },
     {

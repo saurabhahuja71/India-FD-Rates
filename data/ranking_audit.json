@@ -2,7 +2,7 @@
   {
     "category": "private_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-18T08:39:45Z",
+    "generated_at": "2026-12-19T08:21:53Z",
     "banks": [
       {
         "rank": 1,
@@ -28,7 +28,7 @@
       {
         "rank": 4,
         "bank": "Federal Bank",
-        "rate": 7.15,
+        "rate": 7.25,
         "status": "LIVE_VERIFIED",
         "source": "https://www.federal.bank.in/deposit-rate"
       },
@@ -62,7 +62,7 @@
   {
     "category": "public_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-18T08:39:45Z",
+    "generated_at": "2026-12-19T08:21:53Z",
     "banks": [
       {
         "rank": 1,
@@ -131,7 +131,7 @@
   {
     "category": "small_finance",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-18T08:39:45Z",
+    "generated_at": "2026-12-19T08:21:53Z",
     "banks": [
       {
         "rank": 1,

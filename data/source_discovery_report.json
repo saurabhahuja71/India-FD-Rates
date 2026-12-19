@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:38:29Z",
+  "generated_at": "2026-12-19T08:20:32Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -201,14 +201,14 @@
           "url": "https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
-          "content_type": "text/html",
-          "effective_date": "2026-12-15",
-          "contains_explicit_rate_table": true,
-          "automation_accessible": true,
+          "github_actions_status": null,
+          "final_url": null,
+          "content_type": null,
+          "effective_date": null,
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
           "usable": false,
-          "reason": "SBI retail rate rows not found"
+          "reason": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ],
       "selected_source": null,
@@ -383,7 +383,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.iob.bank.in/en/bulkdeposit",
           "content_type": "text/html",
-          "effective_date": "2026-12-18",
+          "effective_date": "2026-12-19",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": false,
@@ -523,7 +523,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.jana.bank.in/interest-rates/",
           "content_type": "text/html",
-          "effective_date": "2026-12-18",
+          "effective_date": "2026-12-19",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,

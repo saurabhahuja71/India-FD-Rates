@@ -1,6 +1,6 @@
 # FD Verification Report
 
-Generated: `2026-12-18T08:39:45Z`
+Generated: `2026-12-19T08:21:53Z`
 
 ## Ranking policy
 
@@ -35,12 +35,13 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 |---|---:|---:|---:|---:|---|
 | IDFC FIRST Bank | 7.25% | 7.5% | 2 | 1 | adapter/source-column correction |
 | Axis Bank | 6.5% | 6.75% | 6 | 5 | adapter/source-column correction |
+| Bank of Baroda | 6.85% | 6.95% | 3 | 2 | adapter/source-column correction |
 | Canara Bank | 6.75% | 6.95% | 3 | 3 | adapter/source-column correction |
 | Punjab National Bank | 6.8% | 7.0% | 3 | 1 | adapter/source-column correction |
 | Utkarsh Small Finance Bank | 8.0% | 8.1% | — | 3 | adapter/source-column correction |
 | AU Small Finance Bank | 7.4% | 7.6% | 5 | 5 | adapter/source-column correction |
 | Jana Small Finance Bank | 8.0% | 8.1% | 3 | 2 | adapter/source-column correction |
-| Federal Bank | 6.9% | 7.15% | 5 | 4 | adapter/source-column correction |
+| Federal Bank | 7.15% | 7.25% | 4 | 4 | adapter/source-column correction |
 | Union Bank of India | 6.55% | 6.8% | 4 | 4 | adapter/source-column correction |
 | Ujjivan Small Finance Bank | 8.1% | 8.2% | 2 | 1 | adapter/source-column correction |
 | RBL Bank | 7.0% | 7.4% | 4 | 3 | RBL adapter previously selected non-callable/Super Senior columns; corrected to callable General/Senior columns |
@@ -51,7 +52,7 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 - **IDFC FIRST Bank** — table: `Interest Rates for Domestic / NRO / NRE Fixed Deposits of less than ₹3 Crore w.e.f. 12 th December 2026*`; tenure: `500 days – 2 years`; regular column: `General` = **7.50%**; senior column: `Senior Citizen` = **7.75%**; source: https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates
 - **Bandhan Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `2 years to less than 3 years`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.45%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.95%**; source: https://www.bandhan.bank.in/fixed-deposit
 - **RBL Bank** — table: `Fixed Deposits – Less than INR 3 crores – Premature Withdrawal Allowed`; tenure: `18 months to 36 months`; regular column: `General Citizen — Interest Rates (per annum)` = **7.40%**; senior column: `Senior Citizen — Senior Citizen Interest Rates (per annum)` = **7.90%**; source: https://www.rbl.bank.in/interest-rates
-- **Federal Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `18 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.15%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.75%**; source: https://www.federal.bank.in/deposit-rate
+- **Federal Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `3 years`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.25%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.85%**; source: https://www.federal.bank.in/deposit-rate
 - **Axis Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `18 months < 2 years`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.75%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.50%**; source: https://www.axisbank.com/interest-rate-on-deposits
 ### public_sector
 - **Punjab National Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `680 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.00%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.50%**; source: https://www.pnbindia.in/interest-rates-deposit.html
