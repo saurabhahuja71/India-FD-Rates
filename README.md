@@ -14,42 +14,41 @@ The rankings use the highest eligible callable resident-domestic-retail FD rate,
 
 | Rank | Bank | Regular Citizen | Senior Citizen | Tenure | Verification | Last Verified | Source |
 |------|------|-----------------|----------------|--------|--------------|---------------|--------|
-| 1 | IDFC FIRST Bank | 7.50% | 7.75% | 500 days – 2 years | LIVE | 20 Dec 2026 | [Official](https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates) |
-| 2 | Bandhan Bank | 7.45% | 7.95% | 2 years to less than 3 years | LIVE | 20 Dec 2026 | [Official](https://www.bandhan.bank.in/fixed-deposit) |
-| 3 | RBL Bank | 7.40% | 7.90% | 18 months to 36 months | LIVE | 20 Dec 2026 | [Official](https://www.rbl.bank.in/interest-rates) |
-| 4 | Federal Bank | 7.25% | 7.85% | 3 years | LIVE | 20 Dec 2026 | [Official](https://www.federal.bank.in/deposit-rate) |
-| 5 | Axis Bank | 6.75% | 7.50% | 18 months < 2 years | LIVE | 20 Dec 2026 | [Official](https://www.axisbank.com/interest-rate-on-deposits) |
+| 1 | IDFC FIRST Bank | 7.50% | 7.75% | 500 days – 2 years | LIVE | 21 Dec 2026 | [Official](https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates) |
+| 2 | Bandhan Bank | 7.45% | 7.95% | 2 years to less than 3 years | LIVE | 21 Dec 2026 | [Official](https://www.bandhan.bank.in/fixed-deposit) |
+| 3 | RBL Bank | 7.40% | 7.90% | 18 months to 36 months | LIVE | 21 Dec 2026 | [Official](https://www.rbl.bank.in/interest-rates) |
+| 4 | Federal Bank | 7.25% | 7.85% | 3 years | LIVE | 21 Dec 2026 | [Official](https://www.federal.bank.in/deposit-rate) |
+| 5 | Axis Bank | 6.75% | 7.50% | 18 months < 2 years | LIVE | 21 Dec 2026 | [Official](https://www.axisbank.com/interest-rate-on-deposits) |
 
 ## 🏛️ Highest Callable Retail FD Rates — Public Sector
 
 | Rank | Bank | Regular Citizen | Senior Citizen | Tenure | Verification | Last Verified | Source |
 |------|------|-----------------|----------------|--------|--------------|---------------|--------|
-| 1 | Punjab National Bank | 7.00% | 7.50% | 680 Days | LIVE | 20 Dec 2026 | [Official](https://www.pnbindia.in/interest-rates-deposit.html) |
-| 2 | Bank of Baroda | 6.95% | 7.45% | bob Golden Goal deposit Scheme (555 Days) | LIVE | 20 Dec 2026 | [Official](https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores) |
-| 3 | Canara Bank | 6.95% | 7.45% | 555 Days ## | LIVE | 20 Dec 2026 | [Official](https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.) |
-| 4 | Union Bank of India | 6.95% | 7.45% | 555 Days | LIVE | 20 Dec 2026 | [Official](https://www.unionbankofindia.bank.in/en/details/rate-of-interest) |
+| 1 | Bank of Baroda | 6.95% | 7.45% | bob Golden Goal deposit Scheme (555 Days) | LIVE | 21 Dec 2026 | [Official](https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores) |
+| 2 | Canara Bank | 6.95% | 7.45% | 555 Days ## | LIVE | 21 Dec 2026 | [Official](https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.) |
+| 3 | Union Bank of India | 6.95% | 7.45% | 555 Days | LIVE | 21 Dec 2026 | [Official](https://www.unionbankofindia.bank.in/en/details/rate-of-interest) |
 
-> ⚠️ Only 4 bank(s) could be verified in the latest collection run.
+> ⚠️ Only 3 bank(s) could be verified in the latest collection run.
 
 ## 🏦 Highest Callable Retail FD Rates — Small Finance
 
 | Rank | Bank | Regular Citizen | Senior Citizen | Tenure | Verification | Last Verified | Source |
 |------|------|-----------------|----------------|--------|--------------|---------------|--------|
-| 1 | Ujjivan Small Finance Bank | 8.20% | 8.70% | 3 Year 1 Day – 3 year 6 months | LIVE | 20 Dec 2026 | [Official](https://www.ujjivansfb.bank.in/interest-rates) |
-| 2 | Jana Small Finance Bank | 8.10% | 8.75% | 3 Years (1095 Days) | LIVE | 20 Dec 2026 | [Official](https://www.janabank.com/interest-rates/) |
-| 3 | Utkarsh Small Finance Bank | 8.10% | 8.50% | 666 Days | LIVE | 20 Dec 2026 | [Official](https://www.utkarsh.bank.in/personal/digital-products/digital-fixed-deposit) |
-| 4 | Shivalik Small Finance Bank | 8.00% | 8.25% | 23 months 1 day to 27 months | LIVE | 20 Dec 2026 | [Official](https://shivalik.bank.in/interest-rate) |
-| 5 | AU Small Finance Bank | 7.60% | 8.10% | 24 Months 1 Day to 30 Months | LIVE | 20 Dec 2026 | [Official](https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates) |
+| 1 | Ujjivan Small Finance Bank | 8.20% | 8.70% | 3 Year 1 Day – 3 year 6 months | LIVE | 21 Dec 2026 | [Official](https://www.ujjivansfb.bank.in/interest-rates) |
+| 2 | Jana Small Finance Bank | 8.10% | 8.75% | 3 Years (1095 Days) | LIVE | 21 Dec 2026 | [Official](https://www.janabank.com/interest-rates/) |
+| 3 | Utkarsh Small Finance Bank | 8.10% | 8.50% | 666 Days | LIVE | 21 Dec 2026 | [Official](https://www.utkarsh.bank.in/personal/digital-products/digital-fixed-deposit) |
+| 4 | Shivalik Small Finance Bank | 8.00% | 8.25% | 23 months 1 day to 27 months | LIVE | 21 Dec 2026 | [Official](https://shivalik.bank.in/interest-rate) |
+| 5 | AU Small Finance Bank | 7.60% | 8.10% | 24 Months 1 Day to 30 Months | LIVE | 21 Dec 2026 | [Official](https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates) |
 
 ## Data Coverage
 
 - **Private Sector:** ✅ 5 / 9 banks verified
-- **Public Sector:** ✅ 4 / 12 banks verified
+- **Public Sector:** ✅ 3 / 12 banks verified
 - **Small Finance:** ✅ 5 / 9 banks verified
 
 ### Last Collection Run
 
-`20 Dec 2026 · source snapshot`
+`21 Dec 2026 · source snapshot`
 
 > ⚠️ FD rates change frequently. Always verify the rate, tenure, eligibility and conditions on the official bank website before investing.
 
