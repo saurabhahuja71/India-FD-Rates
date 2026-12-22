@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:25:19Z",
+  "generated_at": "2026-12-22T09:22:45Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -91,15 +91,15 @@
           "github_actions_status": 200,
           "final_url": "https://www.federal.bank.in/deposit-rate",
           "content_type": "text/html",
-          "effective_date": "2022-10-21",
-          "contains_explicit_rate_table": true,
+          "effective_date": null,
+          "contains_explicit_rate_table": false,
           "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "usable": false,
+          "reason": "no eligible retail rate rows found"
         }
       ],
-      "selected_source": "https://www.federal.bank.in/deposit-rate",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "Yes Bank",
@@ -201,14 +201,14 @@
           "url": "https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": null,
-          "final_url": null,
-          "content_type": null,
-          "effective_date": null,
-          "contains_explicit_rate_table": null,
-          "automation_accessible": false,
+          "github_actions_status": 200,
+          "final_url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
+          "content_type": "text/html",
+          "effective_date": "2026-12-15",
+          "contains_explicit_rate_table": true,
+          "automation_accessible": true,
           "usable": false,
-          "reason": "<urlopen error [Errno 101] Network is unreachable>"
+          "reason": "SBI retail rate rows not found"
         }
       ],
       "selected_source": null,
@@ -241,18 +241,18 @@
           "url": "https://www.pnbindia.in/interest-rates-deposit.html",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": null,
-          "final_url": null,
-          "content_type": null,
-          "effective_date": null,
-          "contains_explicit_rate_table": null,
-          "automation_accessible": false,
-          "usable": false,
-          "reason": "The read operation timed out"
+          "github_actions_status": 200,
+          "final_url": "https://pnb.bank.in/interest-rates-deposit.html",
+          "content_type": "text/html",
+          "effective_date": "2026-03-01",
+          "contains_explicit_rate_table": true,
+          "automation_accessible": true,
+          "usable": true,
+          "reason": "Official source fetched and bank-specific parser validated retail rows."
         }
       ],
-      "selected_source": null,
-      "collection_status": "FAILED"
+      "selected_source": "https://www.pnbindia.in/interest-rates-deposit.html",
+      "collection_status": "LIVE_VERIFIED"
     },
     {
       "bank": "Canara Bank",
@@ -383,7 +383,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.iob.bank.in/en/bulkdeposit",
           "content_type": "text/html",
-          "effective_date": "2026-12-21",
+          "effective_date": "2026-12-22",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": false,
@@ -523,7 +523,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.jana.bank.in/interest-rates/",
           "content_type": "text/html",
-          "effective_date": "2026-12-21",
+          "effective_date": null,
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,
