@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:22:45Z",
+  "generated_at": "2026-12-23T08:58:41Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -201,14 +201,14 @@
           "url": "https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
-          "content_type": "text/html",
-          "effective_date": "2026-12-15",
-          "contains_explicit_rate_table": true,
-          "automation_accessible": true,
+          "github_actions_status": 500,
+          "final_url": null,
+          "content_type": null,
+          "effective_date": null,
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
           "usable": false,
-          "reason": "SBI retail rate rows not found"
+          "reason": "HTTP 500 (https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits) content-type=text/html"
         }
       ],
       "selected_source": null,
@@ -241,18 +241,18 @@
           "url": "https://www.pnbindia.in/interest-rates-deposit.html",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://pnb.bank.in/interest-rates-deposit.html",
-          "content_type": "text/html",
-          "effective_date": "2026-03-01",
-          "contains_explicit_rate_table": true,
-          "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "github_actions_status": null,
+          "final_url": null,
+          "content_type": null,
+          "effective_date": null,
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
+          "usable": false,
+          "reason": "The read operation timed out"
         }
       ],
-      "selected_source": "https://www.pnbindia.in/interest-rates-deposit.html",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "Canara Bank",
@@ -520,18 +520,18 @@
           "url": "https://www.janabank.com/interest-rates/",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://www.jana.bank.in/interest-rates/",
-          "content_type": "text/html",
+          "github_actions_status": null,
+          "final_url": null,
+          "content_type": null,
           "effective_date": null,
-          "contains_explicit_rate_table": true,
-          "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
+          "usable": false,
+          "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
         }
       ],
-      "selected_source": "https://www.janabank.com/interest-rates/",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "Ujjivan Small Finance Bank",

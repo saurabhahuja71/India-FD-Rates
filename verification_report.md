@@ -1,6 +1,6 @@
 # FD Verification Report
 
-Generated: `2026-12-22T09:25:18Z`
+Generated: `2026-12-23T09:00:42Z`
 
 ## Ranking policy
 
@@ -10,10 +10,9 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 
 | Rank | Bank | Rate | Verification |
 |---:|---|---:|---|
-| 1 | Punjab National Bank | 7.00% | LIVE_VERIFIED |
-| 2 | Bank of Baroda | 6.95% | LIVE_VERIFIED |
-| 3 | Canara Bank | 6.95% | LIVE_VERIFIED |
-| 4 | Union Bank of India | 6.95% | LIVE_VERIFIED |
+| 1 | Bank of Baroda | 6.95% | LIVE_VERIFIED |
+| 2 | Canara Bank | 6.95% | LIVE_VERIFIED |
+| 3 | Union Bank of India | 6.95% | LIVE_VERIFIED |
 
 ### Bank of India
 
@@ -35,12 +34,11 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 |---|---:|---:|---:|---:|---|
 | IDFC FIRST Bank | 7.25% | 7.5% | 2 | 1 | adapter/source-column correction |
 | Axis Bank | 6.5% | 6.75% | 6 | 4 | adapter/source-column correction |
-| Bank of Baroda | 6.85% | 6.95% | 3 | 2 | adapter/source-column correction |
-| Canara Bank | 6.75% | 6.95% | 3 | 3 | adapter/source-column correction |
-| Utkarsh Small Finance Bank | 8.0% | 8.1% | — | 3 | adapter/source-column correction |
-| AU Small Finance Bank | 7.4% | 7.6% | 5 | 5 | adapter/source-column correction |
-| Jana Small Finance Bank | 8.0% | 8.1% | 3 | 2 | adapter/source-column correction |
-| Union Bank of India | 6.8% | 6.95% | 4 | 4 | adapter/source-column correction |
+| Bank of Baroda | 6.85% | 6.95% | 3 | 1 | adapter/source-column correction |
+| Canara Bank | 6.75% | 6.95% | 3 | 2 | adapter/source-column correction |
+| Utkarsh Small Finance Bank | 8.0% | 8.1% | — | 2 | adapter/source-column correction |
+| AU Small Finance Bank | 7.4% | 7.6% | 5 | 4 | adapter/source-column correction |
+| Union Bank of India | 6.8% | 6.95% | 4 | 3 | adapter/source-column correction |
 | Ujjivan Small Finance Bank | 8.1% | 8.2% | 2 | 1 | adapter/source-column correction |
 | RBL Bank | 7.0% | 7.4% | 4 | 3 | RBL adapter previously selected non-callable/Super Senior columns; corrected to callable General/Senior columns |
 
@@ -52,13 +50,11 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 - **RBL Bank** — table: `Fixed Deposits – Less than INR 3 crores – Premature Withdrawal Allowed`; tenure: `18 months to 36 months`; regular column: `General Citizen — Interest Rates (per annum)` = **7.40%**; senior column: `Senior Citizen — Senior Citizen Interest Rates (per annum)` = **7.90%**; source: https://www.rbl.bank.in/interest-rates
 - **Axis Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `18 months < 2 years`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.75%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.50%**; source: https://www.axisbank.com/interest-rate-on-deposits
 ### public_sector
-- **Punjab National Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `680 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.00%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.50%**; source: https://www.pnbindia.in/interest-rates-deposit.html
 - **Bank of Baroda** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `bob Golden Goal deposit Scheme (555 Days)`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.95%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.45%**; source: https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores
 - **Canara Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `555 Days ##`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.95%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.45%**; source: https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.
 - **Union Bank of India** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `555 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.95%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.45%**; source: https://www.unionbankofindia.bank.in/en/details/rate-of-interest
 ### small_finance
 - **Ujjivan Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `3 Year 1 Day – 3 year 6 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.20%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.70%**; source: https://www.ujjivansfb.bank.in/interest-rates
-- **Jana Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `3 Years (1095 Days)`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.10%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.75%**; source: https://www.janabank.com/interest-rates/
 - **Utkarsh Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `666 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.10%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.50%**; source: https://www.utkarsh.bank.in/personal/digital-products/digital-fixed-deposit
 - **Shivalik Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `23 months 1 day to 27 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.00%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.25%**; source: https://shivalik.bank.in/interest-rate
 - **AU Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `24 Months 1 Day to 30 Months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.60%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.10%**; source: https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates
