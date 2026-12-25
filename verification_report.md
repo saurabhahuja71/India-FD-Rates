@@ -1,6 +1,6 @@
 # FD Verification Report
 
-Generated: `2026-12-24T09:10:37Z`
+Generated: `2026-12-25T09:21:54Z`
 
 ## Ranking policy
 
@@ -12,8 +12,7 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 |---:|---|---:|---|
 | 1 | Punjab National Bank | 7.00% | LIVE_VERIFIED |
 | 2 | Bank of Baroda | 6.95% | LIVE_VERIFIED |
-| 3 | Canara Bank | 6.95% | LIVE_VERIFIED |
-| 4 | Union Bank of India | 6.95% | LIVE_VERIFIED |
+| 3 | Union Bank of India | 6.95% | LIVE_VERIFIED |
 
 ### Bank of India
 
@@ -36,10 +35,10 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 | IDFC FIRST Bank | 7.25% | 7.5% | 2 | 1 | adapter/source-column correction |
 | Axis Bank | 6.5% | 6.75% | 6 | 4 | adapter/source-column correction |
 | Bank of Baroda | 6.85% | 6.95% | 3 | 2 | adapter/source-column correction |
-| Canara Bank | 6.75% | 6.95% | 3 | 3 | adapter/source-column correction |
+| Punjab National Bank | 6.8% | 7.0% | 3 | 1 | adapter/source-column correction |
 | Utkarsh Small Finance Bank | 8.0% | 8.1% | — | 2 | adapter/source-column correction |
 | AU Small Finance Bank | 7.4% | 7.6% | 5 | 4 | adapter/source-column correction |
-| Union Bank of India | 6.8% | 6.95% | 4 | 4 | adapter/source-column correction |
+| Union Bank of India | 6.8% | 6.95% | 4 | 3 | adapter/source-column correction |
 | Ujjivan Small Finance Bank | 8.1% | 8.2% | 2 | 1 | adapter/source-column correction |
 | RBL Bank | 7.0% | 7.4% | 4 | 3 | RBL adapter previously selected non-callable/Super Senior columns; corrected to callable General/Senior columns |
 
@@ -53,7 +52,6 @@ The published ranking is **highest callable resident-domestic-retail FD rate**, 
 ### public_sector
 - **Punjab National Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `680 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **7.00%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.50%**; source: https://www.pnbindia.in/interest-rates-deposit.html
 - **Bank of Baroda** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `bob Golden Goal deposit Scheme (555 Days)`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.95%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.45%**; source: https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores
-- **Canara Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `555 Days ##`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.95%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.45%**; source: https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.
 - **Union Bank of India** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `555 Days`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **6.95%**; senior column: `Senior Citizen Interest Rates (per annum)` = **7.45%**; source: https://www.unionbankofindia.bank.in/en/details/rate-of-interest
 ### small_finance
 - **Ujjivan Small Finance Bank** — table: `Callable domestic resident retail FD table (adapter-selected)`; tenure: `3 Year 1 Day – 3 year 6 months`; regular column: `General/Regular Citizen Interest Rates (per annum)` = **8.20%**; senior column: `Senior Citizen Interest Rates (per annum)` = **8.70%**; source: https://www.ujjivansfb.bank.in/interest-rates

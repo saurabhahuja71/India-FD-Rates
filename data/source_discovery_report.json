@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:09:12Z",
+  "generated_at": "2026-12-25T09:20:47Z",
   "banks": [
     {
       "bank": "HDFC Bank",
@@ -164,7 +164,7 @@
           "github_actions_status": 200,
           "final_url": "https://www.rbl.bank.in/interest-rates",
           "content_type": "text/html",
-          "effective_date": "2026-10-01",
+          "effective_date": "2026-12-28",
           "contains_explicit_rate_table": true,
           "automation_accessible": true,
           "usable": true,
@@ -261,18 +261,18 @@
           "url": "https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.",
           "source_type": "html",
           "official_domain": true,
-          "github_actions_status": 200,
-          "final_url": "https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.",
-          "content_type": "text/html",
-          "effective_date": "2026-12-09",
-          "contains_explicit_rate_table": true,
-          "automation_accessible": true,
-          "usable": true,
-          "reason": "Official source fetched and bank-specific parser validated retail rows."
+          "github_actions_status": 403,
+          "final_url": null,
+          "content_type": null,
+          "effective_date": null,
+          "contains_explicit_rate_table": null,
+          "automation_accessible": false,
+          "usable": false,
+          "reason": "HTTP 403 (https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.) content-type=text/html"
         }
       ],
-      "selected_source": "https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.",
-      "collection_status": "LIVE_VERIFIED"
+      "selected_source": null,
+      "collection_status": "FAILED"
     },
     {
       "bank": "Union Bank of India",

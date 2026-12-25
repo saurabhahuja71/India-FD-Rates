@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:09:12Z",
+  "generated_at": "2026-12-25T09:20:47Z",
   "failures": [
     {
       "bank": "HDFC Bank",
@@ -118,6 +118,20 @@
       "failure_stage": "retail_section_detection",
       "reason": "all official sources failed",
       "last_http_status": 200,
+      "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
+    },
+    {
+      "bank": "Canara Bank",
+      "attempted_sources": [
+        {
+          "url": "https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.",
+          "type": "html",
+          "error": "HTTP 403 (https://www.canarabank.bank.in/term-deposits-rate-of-interest-p.a.) content-type=text/html"
+        }
+      ],
+      "failure_stage": "source_fetch",
+      "reason": "all official sources failed",
+      "last_http_status": null,
       "validation_rule": "official source, retail section, explicit tenure and regular/senior rate required"
     },
     {
