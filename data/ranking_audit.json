@@ -2,7 +2,7 @@
   {
     "category": "private_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-25T09:21:54Z",
+    "generated_at": "2026-12-26T08:56:00Z",
     "banks": [
       {
         "rank": 1,
@@ -59,24 +59,17 @@
   {
     "category": "public_sector",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-25T09:21:54Z",
+    "generated_at": "2026-12-26T08:56:00Z",
     "banks": [
       {
         "rank": 1,
-        "bank": "Punjab National Bank",
-        "rate": 7.0,
-        "status": "LIVE_VERIFIED",
-        "source": "https://www.pnbindia.in/interest-rates-deposit.html"
-      },
-      {
-        "rank": 2,
         "bank": "Bank of Baroda",
         "rate": 6.95,
         "status": "LIVE_VERIFIED",
         "source": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores"
       },
       {
-        "rank": 3,
+        "rank": 2,
         "bank": "Union Bank of India",
         "rate": 6.95,
         "status": "LIVE_VERIFIED",
@@ -90,6 +83,10 @@
       },
       {
         "bank": "Canara Bank",
+        "reason": "FAILED_SOURCE_PARSING"
+      },
+      {
+        "bank": "Punjab National Bank",
         "reason": "FAILED_SOURCE_PARSING"
       },
       {
@@ -125,7 +122,7 @@
   {
     "category": "small_finance",
     "ranking_type": "callable_retail_fd_including_special_tenure",
-    "generated_at": "2026-12-25T09:21:54Z",
+    "generated_at": "2026-12-26T08:56:00Z",
     "banks": [
       {
         "rank": 1,
